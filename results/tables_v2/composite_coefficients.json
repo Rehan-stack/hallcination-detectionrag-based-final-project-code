@@ -1,0 +1,620 @@
+{
+  "probe_v2": {
+    "composite_all": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": -0.0762,
+        "general_nli_contradiction": -0.1985,
+        "biomed_nli_support": -0.5746,
+        "biomed_nli_contradiction": 0.2394,
+        "summac_zs": -0.0022,
+        "alignscore": 2.4214,
+        "llm_judge": 0.969,
+        "uncertainty_mean": 0.3586,
+        "uncertainty_max": 0.0417,
+        "rules": 2.3788,
+        "lexical_overlap": 0.5968
+      },
+      "intercept": 1.4255849731271666
+    },
+    "composite_no_llm": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.0223,
+        "general_nli_contradiction": -0.1274,
+        "biomed_nli_support": -0.4317,
+        "biomed_nli_contradiction": 0.1263,
+        "summac_zs": -0.0239,
+        "alignscore": 2.9585,
+        "rules": 2.4019,
+        "lexical_overlap": 0.5904
+      },
+      "intercept": 1.303480470679834
+    },
+    "ablate_minus_nli": {
+      "features": [
+        "summac_zs",
+        "alignscore",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "summac_zs": 0.0296,
+        "alignscore": 2.2744,
+        "llm_judge": 0.9076,
+        "uncertainty_mean": 0.3431,
+        "uncertainty_max": 0.0305,
+        "rules": 2.3412,
+        "lexical_overlap": 0.642
+      },
+      "intercept": 1.5943843567840963
+    },
+    "ablate_minus_summac": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "alignscore",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": -0.0762,
+        "general_nli_contradiction": -0.1978,
+        "biomed_nli_support": -0.5755,
+        "biomed_nli_contradiction": 0.2372,
+        "alignscore": 2.4168,
+        "llm_judge": 0.9737,
+        "uncertainty_mean": 0.3596,
+        "uncertainty_max": 0.0448,
+        "rules": 2.3796,
+        "lexical_overlap": 0.5968
+      },
+      "intercept": 1.4248247109025334
+    },
+    "ablate_minus_alignscore": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": -0.0592,
+        "general_nli_contradiction": 0.1483,
+        "biomed_nli_support": -0.0969,
+        "biomed_nli_contradiction": -0.0244,
+        "summac_zs": 0.0597,
+        "llm_judge": 1.6866,
+        "uncertainty_mean": 0.3288,
+        "uncertainty_max": 0.4338,
+        "rules": 2.5059,
+        "lexical_overlap": 1.0007
+      },
+      "intercept": 0.9657505407947681
+    },
+    "ablate_minus_llm_judge": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.0201,
+        "general_nli_contradiction": -0.1432,
+        "biomed_nli_support": -0.5538,
+        "biomed_nli_contradiction": 0.2395,
+        "summac_zs": 0.0186,
+        "alignscore": 2.8388,
+        "uncertainty_mean": 0.2837,
+        "uncertainty_max": 0.2616,
+        "rules": 2.3449,
+        "lexical_overlap": 0.6571
+      },
+      "intercept": 1.2852650331492206
+    },
+    "ablate_minus_uncertainty": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "llm_judge",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": -0.0772,
+        "general_nli_contradiction": -0.1655,
+        "biomed_nli_support": -0.5105,
+        "biomed_nli_contradiction": 0.1728,
+        "summac_zs": -0.0699,
+        "alignscore": 2.4446,
+        "llm_judge": 0.9407,
+        "rules": 2.4566,
+        "lexical_overlap": 0.5508
+      },
+      "intercept": 1.3957600874984462
+    },
+    "ablate_minus_rules": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.0635,
+        "general_nli_contradiction": -0.258,
+        "biomed_nli_support": -0.4,
+        "biomed_nli_contradiction": 0.24,
+        "summac_zs": 0.1733,
+        "alignscore": 2.7175,
+        "llm_judge": 0.924,
+        "uncertainty_mean": 0.6832,
+        "uncertainty_max": -0.1344
+      },
+      "intercept": 1.0677845311769723
+    }
+  },
+  "medhallu": {
+    "composite_all": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.304,
+        "general_nli_contradiction": 0.2393,
+        "biomed_nli_support": 0.081,
+        "biomed_nli_contradiction": -0.0407,
+        "summac_zs": -0.0709,
+        "alignscore": 0.5165,
+        "llm_judge": 1.9868,
+        "uncertainty_mean": -1.0468,
+        "uncertainty_max": -0.3266,
+        "rules": -0.2159,
+        "lexical_overlap": 0.1134
+      },
+      "intercept": -0.16841117817846488
+    },
+    "composite_no_llm": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.2591,
+        "general_nli_contradiction": 0.3783,
+        "biomed_nli_support": 0.6832,
+        "biomed_nli_contradiction": -0.3652,
+        "summac_zs": -0.0049,
+        "alignscore": 0.8219,
+        "rules": -0.0707,
+        "lexical_overlap": -0.2471
+      },
+      "intercept": -0.04690691641010374
+    },
+    "ablate_minus_nli": {
+      "features": [
+        "summac_zs",
+        "alignscore",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "summac_zs": -0.0197,
+        "alignscore": 0.6634,
+        "llm_judge": 2.0428,
+        "uncertainty_mean": -1.036,
+        "uncertainty_max": -0.3264,
+        "rules": -0.2057,
+        "lexical_overlap": 0.0851
+      },
+      "intercept": -0.1695085536406764
+    },
+    "ablate_minus_summac": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "alignscore",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.3084,
+        "general_nli_contradiction": 0.2289,
+        "biomed_nli_support": 0.0716,
+        "biomed_nli_contradiction": -0.0478,
+        "alignscore": 0.5147,
+        "llm_judge": 1.979,
+        "uncertainty_mean": -1.0531,
+        "uncertainty_max": -0.3231,
+        "rules": -0.2221,
+        "lexical_overlap": 0.1271
+      },
+      "intercept": -0.17202466880378575
+    },
+    "ablate_minus_alignscore": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.5163,
+        "general_nli_contradiction": 0.2478,
+        "biomed_nli_support": 0.1245,
+        "biomed_nli_contradiction": -0.0936,
+        "summac_zs": -0.0655,
+        "llm_judge": 2.0817,
+        "uncertainty_mean": -1.0048,
+        "uncertainty_max": -0.3247,
+        "rules": -0.2122,
+        "lexical_overlap": 0.1453
+      },
+      "intercept": -0.13185813139189081
+    },
+    "ablate_minus_llm_judge": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.3896,
+        "general_nli_contradiction": 0.3767,
+        "biomed_nli_support": 0.6723,
+        "biomed_nli_contradiction": -0.3924,
+        "summac_zs": 0.0989,
+        "alignscore": 0.9374,
+        "uncertainty_mean": -0.8628,
+        "uncertainty_max": -0.4901,
+        "rules": -0.1175,
+        "lexical_overlap": 0.0942
+      },
+      "intercept": -0.07744699509590497
+    },
+    "ablate_minus_uncertainty": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "llm_judge",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.2161,
+        "general_nli_contradiction": 0.2516,
+        "biomed_nli_support": 0.0434,
+        "biomed_nli_contradiction": 0.0012,
+        "summac_zs": -0.1775,
+        "alignscore": 0.3614,
+        "llm_judge": 1.9164,
+        "rules": -0.1607,
+        "lexical_overlap": -0.2493
+      },
+      "intercept": -0.12276363453548982
+    },
+    "ablate_minus_rules": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.3482,
+        "general_nli_contradiction": 0.1886,
+        "biomed_nli_support": 0.0787,
+        "biomed_nli_contradiction": -0.0339,
+        "summac_zs": -0.1118,
+        "alignscore": 0.5225,
+        "llm_judge": 1.9744,
+        "uncertainty_mean": -1.0191,
+        "uncertainty_max": -0.3042
+      },
+      "intercept": -0.16766953159030853
+    }
+  },
+  "ragtruth": {
+    "composite_all": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.3573,
+        "general_nli_contradiction": 0.003,
+        "biomed_nli_support": 0.1047,
+        "biomed_nli_contradiction": -0.028,
+        "summac_zs": 0.2732,
+        "alignscore": 0.6767,
+        "llm_judge": 0.7081,
+        "uncertainty_mean": -0.4255,
+        "uncertainty_max": -0.0237,
+        "rules": 0.0123,
+        "lexical_overlap": 0.6203
+      },
+      "intercept": -0.8277677818128205
+    },
+    "composite_no_llm": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.328,
+        "general_nli_contradiction": 0.02,
+        "biomed_nli_support": 0.1102,
+        "biomed_nli_contradiction": -0.0618,
+        "summac_zs": 0.2982,
+        "alignscore": 0.8685,
+        "rules": 0.0071,
+        "lexical_overlap": 0.5368
+      },
+      "intercept": -0.6573202484234891
+    },
+    "ablate_minus_nli": {
+      "features": [
+        "summac_zs",
+        "alignscore",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "summac_zs": 0.3122,
+        "alignscore": 0.7343,
+        "llm_judge": 0.6951,
+        "uncertainty_mean": -0.4233,
+        "uncertainty_max": -0.0283,
+        "rules": 0.0249,
+        "lexical_overlap": 0.6776
+      },
+      "intercept": -0.791808702616717
+    },
+    "ablate_minus_summac": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "alignscore",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.3744,
+        "general_nli_contradiction": 0.0045,
+        "biomed_nli_support": 0.1196,
+        "biomed_nli_contradiction": -0.0379,
+        "alignscore": 0.6957,
+        "llm_judge": 0.7031,
+        "uncertainty_mean": -0.4401,
+        "uncertainty_max": -0.0398,
+        "rules": 0.0225,
+        "lexical_overlap": 0.6234
+      },
+      "intercept": -0.8061096392775464
+    },
+    "ablate_minus_alignscore": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.482,
+        "general_nli_contradiction": -0.0184,
+        "biomed_nli_support": 0.1715,
+        "biomed_nli_contradiction": -0.0377,
+        "summac_zs": 0.3639,
+        "llm_judge": 0.8886,
+        "uncertainty_mean": -0.3973,
+        "uncertainty_max": -0.009,
+        "rules": 0.0766,
+        "lexical_overlap": 0.8133
+      },
+      "intercept": -0.7293085911712538
+    },
+    "ablate_minus_llm_judge": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "uncertainty_mean",
+        "uncertainty_max",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.3082,
+        "general_nli_contradiction": 0.0498,
+        "biomed_nli_support": 0.1409,
+        "biomed_nli_contradiction": -0.0981,
+        "summac_zs": 0.2509,
+        "alignscore": 0.8953,
+        "uncertainty_mean": -0.2212,
+        "uncertainty_max": -0.0793,
+        "rules": 0.0037,
+        "lexical_overlap": 0.6207
+      },
+      "intercept": -0.6743160627906903
+    },
+    "ablate_minus_uncertainty": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "llm_judge",
+        "rules",
+        "lexical_overlap"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.3767,
+        "general_nli_contradiction": -0.0375,
+        "biomed_nli_support": 0.0531,
+        "biomed_nli_contradiction": 0.0241,
+        "summac_zs": 0.3611,
+        "alignscore": 0.6515,
+        "llm_judge": 0.6324,
+        "rules": 0.0304,
+        "lexical_overlap": 0.4782
+      },
+      "intercept": -0.7836282162373136
+    },
+    "ablate_minus_rules": {
+      "features": [
+        "general_nli_support",
+        "general_nli_contradiction",
+        "biomed_nli_support",
+        "biomed_nli_contradiction",
+        "summac_zs",
+        "alignscore",
+        "llm_judge",
+        "uncertainty_mean",
+        "uncertainty_max"
+      ],
+      "coef_standardised": {
+        "general_nli_support": 0.4506,
+        "general_nli_contradiction": -0.0092,
+        "biomed_nli_support": 0.078,
+        "biomed_nli_contradiction": 0.0108,
+        "summac_zs": 0.2846,
+        "alignscore": 0.8022,
+        "llm_judge": 0.7059,
+        "uncertainty_mean": -0.2597,
+        "uncertainty_max": -0.0162
+      },
+      "intercept": -0.715104513308671
+    }
+  }
+}
